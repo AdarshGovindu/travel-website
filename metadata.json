@@ -1,0 +1,8 @@
+{
+  "name": "Safarnama Holidays",
+  "description": "The gold standard in bespoke luxury travel. Experience world-class tours and elite concierge services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
